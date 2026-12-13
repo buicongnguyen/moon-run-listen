@@ -9,8 +9,9 @@ button{touch-action:manipulation}
 #pick button{padding:10px}
 #pick{flex-wrap:wrap}
 @media(max-width:750px){header small{display:none}header{padding-bottom:12px}header h1{font-size:26px}#reveal{font-size:14px;padding:10px}aside{scroll-snap-type:x proximity}aside button{scroll-snap-align:start;padding:8px 12px}.intro{margin:14px 0;font-size:15px}.desc{margin-bottom:16px}.switch button{padding:11px 8px;text-align:center}.actions{margin:12px 0}.actions a{padding:10px}#pick{gap:5px}#pick button{padding:10px 8px}}
+header .room{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap;color:#ffd090;font-weight:600;font-size:15px}header .rooms{display:flex;gap:8px;align-items:center}@media(max-width:750px){header .room{padding:8px;font-size:14px}header{gap:6px}}@media(max-width:365px){header .rooms{width:100%;justify-content:space-between}}
 </style>
-<header><h1>Moon Run</h1><small>Listening room &nbsp; / &nbsp; 6 songs &nbsp; / &nbsp; 18 takes</small><button id="reveal">Reveal models</button></header>
+<header><h1>Moon Run</h1><small>Listening room &nbsp; / &nbsp; 6 songs &nbsp; / &nbsp; 18 takes</small><div class="rooms"><a class="room" lang="vi" href="./moon-run-vi/">Lời Việt</a><button id="reveal">Reveal models</button></div></header>
 <div class="intro">Choose a song, then compare A, B and C. Pick your favorite before revealing the models.</div><main><aside id="nav" aria-label="Songs"></aside><section class="panel">
 <div class="overline" id="crew"></div><h2 id="title"></h2><div class="desc" id="brief"></div>
 <div class="switch" id="switches"></div><audio controls preload="metadata" id="audio"></audio>
